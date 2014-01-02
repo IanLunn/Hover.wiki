@@ -1,1 +1,1 @@
-Welcome to the Hover wiki!
+[Hacks Explained](https://github.com/IanLunn/Hover/wiki/Hacks-Explained)
