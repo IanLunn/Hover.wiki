@@ -1,5 +1,18 @@
 hover.css makes use of some hacks to improve the appearance of effects. You should be fine to keep these hacks as they are, but it may be possible you don't need them either. A description of each hack follows.
 
+## Force Block Level
+
+To make an element "transformable", Hover.css  gives the following to all elements it is applied to:
+
+```css
+display: inline-block;
+vertical-align: middle;
+```
+
+Should you wish to override this behavior, either remove the above CSS from hover.css or change the `display` property for the element. Be sure to declare the override after the hover.css declarations so the CSS cascade will take effect. Alternatively, if you are using the SASS version of Hover.css, you can remove/comment out the `forceBlockLevel()` mixin found in `scss/_hacks.scss`.
+
+For more information about Transformable elements, see the [CSS Transforms Module](http://www.w3.org/TR/css3-transforms/#transformable-element).
+
 ## Font Smoothing
 
 To improve the appearance of fonts, they are smoothed in various browsers using the following CSS:
