@@ -1,18 +1,18 @@
 hover.css makes use of some hacks to improve the appearance of effects. You should be fine to keep these hacks as they are, but it may be possible you don't need them either. A description of each hack follows.
 
-## Hide Tap Highlight Colour
+## Font Smoothing
 
-In some touch enabled browsers powered by WebKit and Blink (such as Safari for iOS), when an element is clicked, it briefly flashes with a highlight colour. hover.css removes this highlight colour by using a transparent colour, with the following CSS:
+To improve the appearance of fonts, they are smoothed in various browsers using the following CSS:
 
 ```css
--webkit-tap-highlight-color: rgba(0,0,0,0);
+-webkit-backface-visibility: hidden;
+backface-visibility: hidden;
+-moz-osx-font-smoothing: grayscale;
 ```
-
-Remove the above line to re-enable the browser's default highlight colour.
 
 ## Enable Hardware Acceleration
 
-As many of hover.css' effects rely on CSS3 transforms, hardware acceleration is enabled using the following:
+As many hover.css effects rely on CSS3 transforms, hardware acceleration is enabled using the following:
 
 ```css
 transform: translateZ(0);
