@@ -28,10 +28,10 @@ On many mobile/tablet devices, using transforms can cause a thin line to be draw
 box-shadow: 0 0 1px rgba(0, 0, 0, 0);
 ```
 
-When `box-shadow` is used as a part of a hover.css effect, this hack is applied as a secondary `box-shadow`, in the `.border-fade` effect for example:
+When `box-shadow` is used as a part of a hover.css effect, this hack is applied as a secondary `box-shadow`, in the `.hvr-border-fade` effect for example:
 
 ```css
-.border-fade {
+.hvr-border-fade {
   box-shadow: inset 0 0 0 4px #ececec,
               0 0 1px rgba(0, 0, 0, 0);
 }
