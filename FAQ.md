@@ -1,1 +1,2 @@
 - [How do I change the position of FontAwesome icons from left to right and vice versa](https://github.com/IanLunn/Hover/issues/52#issuecomment-71651200)
+- [How can I support the future development of Hover.css?](https://github.com/IanLunn/Hover#support-future-development)
