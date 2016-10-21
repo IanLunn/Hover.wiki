@@ -17,12 +17,12 @@ For more information about Transformable elements, see the [CSS Transforms Modul
 
 **Update (21st Oct 2016)**: No longer used due to [`backface-visibility: hidden;` bug in Windows 10 / IE 11](https://github.com/IanLunn/Hover/issues/71). If you'd like to smooth fonts that are used in a Hover.css effect, add `-webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;` to your chosen element.
 
-~To improve the appearance of fonts, they are smoothed in various browsers using the following CSS:~
+To improve the appearance of fonts, they are smoothed in various browsers using the following CSS:
 
 ```css
-~-webkit-backface-visibility: hidden;~
-~backface-visibility: hidden;~
-~-moz-osx-font-smoothing: grayscale;~
+-webkit-backface-visibility: hidden;
+backface-visibility: hidden;
+-moz-osx-font-smoothing: grayscale;
 ```
 
 ## Enable Hardware Acceleration
